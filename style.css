@@ -39,13 +39,12 @@
 
 .option-container {
     height: fit-content;
-    padding: 10px;
     border-radius: 17px;
     display: flex;
     justify-content: space-between;
     flex-direction: column;
     margin: 10px 0;
-    border: 1px solid #000000;
+    border: 1px solid var(--deliveroo-blue);
     width: 50%;
 }
 
@@ -56,14 +55,28 @@
 .option-list li {
     margin: 15px 0;
     text-align: center;
+    padding: 0 10px;
+    font-size: 12px;
 }
 
 .option-reveal {
     background-color: var(--deliveroo-blue);
     border-radius: 17px;
-    padding: 20px;
+    padding: 10px;
     margin-top: 10px;
     margin-left: 20px;
+}
+
+.selected-option {
+    background-color: var(--deliveroo-blue);
+    color: var(--nandos-white);
+    padding: 2px 0;
+    width: 120%;
+}
+
+.selected-option li {
+    margin-right: 15px;
+    font-size: 14px;
 }
 
 .menu-section {
@@ -78,10 +91,12 @@
     row-gap: 10px;
 }
 
-.grid-image {
+.image-option {
     width: 90%;
     height: auto;
     margin: auto;
+    border-radius: 10px;
+    border: 1.5px solid var(--nandos-white);
 }
 
 .product-image {
