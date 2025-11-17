@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Hammersmith+One&display=swap');
+
+:root {
+    --nandos-red: #E2231A;
+    --nandos-black: #000000;
+    --nandos-white: #FFFFFF;
+    --deliveroo-blue: #00ccbc;
+    --nandos-font: 'Hammersmith One', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--nandos-font);
+}
+
+.nandos-container {
+    width: 402px;
+    height: 874px;
+    border: 1px solid #000000;
+    padding: 10px;
+    overflow-y: scroll;
+}
+
+.safe-zone {
+    height: 70px;
+    width: 100%;
+}
+
+.nandos-logo {
+    width: 100%;
+    height: auto;
+}
+
+.promo-banner {
+    width: 100%;
+}
+
+.option-container {
+    height: fit-content;
+    padding: 10px;
+    border-radius: 17px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    margin: 10px 0;
+    border: 1px solid #000000;
+    width: 50%;
+}
+
+.option-list {
+    list-style: none;
+}
+
+.option-list li {
+    margin: 15px 0;
+    text-align: center;
+}
+
+.option-reveal {
+    background-color: var(--deliveroo-blue);
+    border-radius: 17px;
+    padding: 20px;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+.menu-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 10px;
+}
+
+.grid-image {
+    width: 90%;
+    height: auto;
+    margin: auto;
+}
+
+.product-image {
+    width: 100%;
+    height: auto;
+}
+
+.terms {
+    width: 100%;
+    text-align: center;
+}
